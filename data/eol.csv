@@ -1,0 +1,27 @@
+platform,product,version,end_mainstream,end_extended,note,source_url,checked
+Adobe Experience Manager,AEM,6.5 on-premise,2027-02-28,2028-02-28,"Extended support is by Adobe approval, with security fixes on Service Pack 26 only.",https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-42541,2026-12-20
+Adobe Experience Manager,AEM,6.5 on Adobe Managed Services,2026-08-31,,,https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/update-releases-roadmap.html,2026-12-20
+Adobe Experience Manager,AEM,6.5 LTS,,,Adobe has scheduled quarterly service packs to November 2027.,https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-42541,2026-12-20
+Adobe Experience Manager,AEM,6.4,,,Adobe's 6.4 documentation says it has reached the end of extended support. No date on that page.,https://experienceleague.adobe.com/en/docs/experience-manager-64,2026-12-20
+Adobe Experience Manager,AEM,as a Cloud Service,,,"Adobe updates it continuously, so there is no version to retire.",https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/overview/introduction,2026-12-20
+Sitecore,Sitecore XP and XM,10.5,2029-12-31,2032-12-31,Sustaining support to 31 Dec 2034.,https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0641167,2026-12-20
+Sitecore,Sitecore XP and XM,10.4,2027-12-31,2030-12-31,Sustaining support to 31 Dec 2032.,https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0641167,2026-12-20
+Sitecore,Sitecore XP and XM,10.3,2025-12-31,2028-12-31,Sustaining support to 31 Dec 2030.,https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0641167,2026-12-20
+Sitecore,Sitecore XP and XM,10.2,2024-12-31,2027-12-31,Sustaining support to 31 Dec 2029.,https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0641167,2026-12-20
+Sitecore,Sitecore XP and XM,10.0 and 10.1,2023-12-31,2026-12-31,Sustaining support to 31 Dec 2028.,https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0641167,2026-12-20
+Sitecore,Sitecore XP and XM,9.2 and 9.3,2022-12-31,2025-12-31,Sustaining support to 31 Dec 2027.,https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0641167,2026-12-20
+Magnolia,Magnolia,6.4,,,"Current release, out since 12 Nov 2025.",https://docs.magnolia-cms.com/support/release-support-and-life-cycle/,2026-12-20
+Magnolia,Magnolia,6.3,2026-09-30,2027-09-30,Magnolia calls the second phase limited support.,https://docs.magnolia-cms.com/support/release-support-and-life-cycle/,2026-12-20
+Magnolia,Magnolia,6.2,2026-09-30,2027-09-30,Magnolia calls the second phase limited support.,https://docs.magnolia-cms.com/support/release-support-and-life-cycle/,2026-12-20
+Magnolia,Magnolia,5.7,2023-12-31,,End of life for the last 5.x release.,https://docs.magnolia-cms.com/support/release-support-and-life-cycle/,2026-12-20
+Drupal,Drupal core,11,2028-12-01,,Community security coverage. Exact day not yet set.,https://www.drupal.org/about/core/policies/core-release-cycles/schedule,2026-12-20
+Drupal,Drupal core,10,2026-12-11,,Community security coverage.,https://www.drupal.org/about/core/policies/core-release-cycles/schedule,2026-12-20
+Drupal,Drupal core,7,2025-01-05,,Community security coverage.,https://www.drupal.org/about/core/policies/core-release-cycles/schedule,2026-12-20
+Acquia,Acquia,Drupal 10,2026-12-09,,,https://docs.acquia.com/service-offerings/drupal-10x-end-life-faqs,2026-12-20
+Acquia,Acquia,Drupal 7,2025-11-30,,Acquia names HeroDevs Never-Ending Support as the route after November 2025.,https://acquia.com/drupal/versions/drupal-7,2026-12-20
+Optimizely,Optimizely CMS,13,,,Current major version.,https://docs.optimizely.com/cms-12/release-notes/2026-optimizely-cms-12-release-notes,2026-12-20
+Optimizely,Optimizely CMS,12,,,Maintained as the one prior major version.,https://docs.optimizely.com/cms-12/release-notes/2026-optimizely-cms-12-release-notes,2026-12-20
+Optimizely,Optimizely CMS,"11 and earlier, including Episerver",2026-04-10,,Optimizely's major version policy of 10 April 2026 maintains only the current and one prior version.,https://docs.optimizely.com/cms-12/release-notes/2026-optimizely-cms-12-release-notes,2026-12-20
+Kentico,Kentico Xperience,13,2026-12-31,,"From 1 Jan 2027 Kentico stops all fixes, including security fixes.",https://kentico.com/services/support/support-lifecycle,2026-12-20
+Liferay,Liferay DXP,2026.Q1 LTS,2029-03-17,2031-03-17,Liferay calls the second phase limited support.,https://www.liferay.com/liferay-service-life-policy,2026-12-20
+Liferay,Liferay DXP,7.4,2027-09-01,,Liferay's rule is four years of premium support from the final 7.4 release of 1 Sept 2023.,https://www.liferay.com/liferay-service-life-policy,2026-12-20

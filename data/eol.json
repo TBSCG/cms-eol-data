@@ -1,0 +1,269 @@
+{
+ "name": "cms-eol-data",
+ "checked": "2026-12-20",
+ "maintainer": "TBSCG",
+ "page": "https://www.tbscg.com/resources/platform-end-of-life-tracker.html",
+ "licence": "CC BY 4.0",
+ "rows": [
+  {
+   "platform": "Adobe Experience Manager",
+   "product": "AEM",
+   "version": "6.5 on-premise",
+   "end_mainstream": "2027-02-28",
+   "end_extended": "2028-02-28",
+   "note": "Extended support is by Adobe approval, with security fixes on Service Pack 26 only.",
+   "source_url": "https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-42541",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Adobe Experience Manager",
+   "product": "AEM",
+   "version": "6.5 on Adobe Managed Services",
+   "end_mainstream": "2026-08-31",
+   "end_extended": null,
+   "note": "",
+   "source_url": "https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/update-releases-roadmap.html",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Adobe Experience Manager",
+   "product": "AEM",
+   "version": "6.5 LTS",
+   "end_mainstream": null,
+   "end_extended": null,
+   "note": "Adobe has scheduled quarterly service packs to November 2027.",
+   "source_url": "https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-42541",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Adobe Experience Manager",
+   "product": "AEM",
+   "version": "6.4",
+   "end_mainstream": null,
+   "end_extended": null,
+   "note": "Adobe's 6.4 documentation says it has reached the end of extended support. No date on that page.",
+   "source_url": "https://experienceleague.adobe.com/en/docs/experience-manager-64",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Adobe Experience Manager",
+   "product": "AEM",
+   "version": "as a Cloud Service",
+   "end_mainstream": null,
+   "end_extended": null,
+   "note": "Adobe updates it continuously, so there is no version to retire.",
+   "source_url": "https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/overview/introduction",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Sitecore",
+   "product": "Sitecore XP and XM",
+   "version": "10.5",
+   "end_mainstream": "2029-12-31",
+   "end_extended": "2032-12-31",
+   "note": "Sustaining support to 31 Dec 2034.",
+   "source_url": "https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0641167",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Sitecore",
+   "product": "Sitecore XP and XM",
+   "version": "10.4",
+   "end_mainstream": "2027-12-31",
+   "end_extended": "2030-12-31",
+   "note": "Sustaining support to 31 Dec 2032.",
+   "source_url": "https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0641167",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Sitecore",
+   "product": "Sitecore XP and XM",
+   "version": "10.3",
+   "end_mainstream": "2025-12-31",
+   "end_extended": "2028-12-31",
+   "note": "Sustaining support to 31 Dec 2030.",
+   "source_url": "https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0641167",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Sitecore",
+   "product": "Sitecore XP and XM",
+   "version": "10.2",
+   "end_mainstream": "2024-12-31",
+   "end_extended": "2027-12-31",
+   "note": "Sustaining support to 31 Dec 2029.",
+   "source_url": "https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0641167",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Sitecore",
+   "product": "Sitecore XP and XM",
+   "version": "10.0 and 10.1",
+   "end_mainstream": "2023-12-31",
+   "end_extended": "2026-12-31",
+   "note": "Sustaining support to 31 Dec 2028.",
+   "source_url": "https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0641167",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Sitecore",
+   "product": "Sitecore XP and XM",
+   "version": "9.2 and 9.3",
+   "end_mainstream": "2022-12-31",
+   "end_extended": "2025-12-31",
+   "note": "Sustaining support to 31 Dec 2027.",
+   "source_url": "https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0641167",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Magnolia",
+   "product": "Magnolia",
+   "version": "6.4",
+   "end_mainstream": null,
+   "end_extended": null,
+   "note": "Current release, out since 12 Nov 2025.",
+   "source_url": "https://docs.magnolia-cms.com/support/release-support-and-life-cycle/",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Magnolia",
+   "product": "Magnolia",
+   "version": "6.3",
+   "end_mainstream": "2026-09-30",
+   "end_extended": "2027-09-30",
+   "note": "Magnolia calls the second phase limited support.",
+   "source_url": "https://docs.magnolia-cms.com/support/release-support-and-life-cycle/",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Magnolia",
+   "product": "Magnolia",
+   "version": "6.2",
+   "end_mainstream": "2026-09-30",
+   "end_extended": "2027-09-30",
+   "note": "Magnolia calls the second phase limited support.",
+   "source_url": "https://docs.magnolia-cms.com/support/release-support-and-life-cycle/",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Magnolia",
+   "product": "Magnolia",
+   "version": "5.7",
+   "end_mainstream": "2023-12-31",
+   "end_extended": null,
+   "note": "End of life for the last 5.x release.",
+   "source_url": "https://docs.magnolia-cms.com/support/release-support-and-life-cycle/",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Drupal",
+   "product": "Drupal core",
+   "version": "11",
+   "end_mainstream": "2028-12-01",
+   "end_extended": null,
+   "note": "Community security coverage. Exact day not yet set.",
+   "source_url": "https://www.drupal.org/about/core/policies/core-release-cycles/schedule",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Drupal",
+   "product": "Drupal core",
+   "version": "10",
+   "end_mainstream": "2026-12-11",
+   "end_extended": null,
+   "note": "Community security coverage.",
+   "source_url": "https://www.drupal.org/about/core/policies/core-release-cycles/schedule",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Drupal",
+   "product": "Drupal core",
+   "version": "7",
+   "end_mainstream": "2025-01-05",
+   "end_extended": null,
+   "note": "Community security coverage.",
+   "source_url": "https://www.drupal.org/about/core/policies/core-release-cycles/schedule",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Acquia",
+   "product": "Acquia",
+   "version": "Drupal 10",
+   "end_mainstream": "2026-12-09",
+   "end_extended": null,
+   "note": "",
+   "source_url": "https://docs.acquia.com/service-offerings/drupal-10x-end-life-faqs",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Acquia",
+   "product": "Acquia",
+   "version": "Drupal 7",
+   "end_mainstream": "2025-11-30",
+   "end_extended": null,
+   "note": "Acquia names HeroDevs Never-Ending Support as the route after November 2025.",
+   "source_url": "https://acquia.com/drupal/versions/drupal-7",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Optimizely",
+   "product": "Optimizely CMS",
+   "version": "13",
+   "end_mainstream": null,
+   "end_extended": null,
+   "note": "Current major version.",
+   "source_url": "https://docs.optimizely.com/cms-12/release-notes/2026-optimizely-cms-12-release-notes",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Optimizely",
+   "product": "Optimizely CMS",
+   "version": "12",
+   "end_mainstream": null,
+   "end_extended": null,
+   "note": "Maintained as the one prior major version.",
+   "source_url": "https://docs.optimizely.com/cms-12/release-notes/2026-optimizely-cms-12-release-notes",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Optimizely",
+   "product": "Optimizely CMS",
+   "version": "11 and earlier, including Episerver",
+   "end_mainstream": "2026-04-10",
+   "end_extended": null,
+   "note": "Optimizely's major version policy of 10 April 2026 maintains only the current and one prior version.",
+   "source_url": "https://docs.optimizely.com/cms-12/release-notes/2026-optimizely-cms-12-release-notes",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Kentico",
+   "product": "Kentico Xperience",
+   "version": "13",
+   "end_mainstream": "2026-12-31",
+   "end_extended": null,
+   "note": "From 1 Jan 2027 Kentico stops all fixes, including security fixes.",
+   "source_url": "https://kentico.com/services/support/support-lifecycle",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Liferay",
+   "product": "Liferay DXP",
+   "version": "2026.Q1 LTS",
+   "end_mainstream": "2029-03-17",
+   "end_extended": "2031-03-17",
+   "note": "Liferay calls the second phase limited support.",
+   "source_url": "https://www.liferay.com/liferay-service-life-policy",
+   "checked": "2026-12-20"
+  },
+  {
+   "platform": "Liferay",
+   "product": "Liferay DXP",
+   "version": "7.4",
+   "end_mainstream": "2027-09-01",
+   "end_extended": null,
+   "note": "Liferay's rule is four years of premium support from the final 7.4 release of 1 Sept 2023.",
+   "source_url": "https://www.liferay.com/liferay-service-life-policy",
+   "checked": "2026-12-20"
+  }
+ ]
+}
